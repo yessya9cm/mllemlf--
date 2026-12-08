@@ -188,3 +188,12 @@
     visibility: hidden !important;
   }
 }
+@media (max-width: 700px) {
+  .round-link {
+    transform: rotate(180deg);
+  }
+
+  .round-link:hover {
+    transform: rotate(180deg);
+  }
+}
