@@ -1,4 +1,5 @@
 import "./style.css";
+import "./mobile.css";
 const defaultServices = [
   { id: 'xs', category: 'Покрытие', name: 'Покрытие XS', detail: 'Без длины', price: 2500, note: 'Цвет, форма и настроение — выбираем вместе.' },
   { id: 's', category: 'Наращивание / коррекция', name: 'S', detail: 'До 3 длины', price: 3000, note: 'Аккуратная длина для тех, кому хочется чуть больше.' },
