@@ -47,3 +47,56 @@
 @media(max-width:850px) and (min-width:701px){.service-layout{grid-template-columns:46% 54%}.service-feature{padding-left:24px;padding-right:12px}.wheel-option-name{font-size:15px}.wheel-option.active .wheel-option-name{font-size:22px}.wheel-controls{right:8px;gap:5px}.service-hint{font-size:7px}}
 @media(max-width:700px){.service-layout{grid-template-columns:1fr;min-height:0}.service-browser{padding:20px 0 18px;border:0;border-bottom:1px solid var(--line)}.category-list{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;padding:0 0 9px;margin-right:-22px;scrollbar-width:none}.category-list::-webkit-scrollbar{display:none}.wheel-stage{--wheel-size:480px;--wheel-radius:240px;--wheel-edge:100px;--list-left:112px;min-height:470px}.wheel-pointer{top:45%}.wheel-option{min-height:48px;gap:6px}.wheel-option-name{font-size:15px}.wheel-option.active .wheel-option-name{font-size:22px}.wheel-option-index{font-size:8px;min-width:15px}.wheel-controls{left:var(--list-left);right:8px;bottom:0;gap:5px}.wheel-stepper button{width:40px;height:40px}.wheel-stepper>span{font-size:8px}.service-hint{font-size:7px}.service-feature{padding:25px 0 22px;border-left:0;border-top:1px solid var(--line);min-height:560px}.feature-art{height:235px}}
 @media(prefers-reduced-motion:reduce){.wheel-dial,.wheel-option,.service-feature .feature-info{transition:none!important;animation:none!important}}
+.works-teaser {
+  min-height: 360px;
+  position: relative;
+  overflow: hidden;
+  padding: 28px;
+  background: #171717;
+  color: #f0eee8;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.works-teaser-index,
+.works-teaser-note {
+  font: 10px 'Courier New', monospace;
+  letter-spacing: .12em;
+  color: #aaa69f;
+  z-index: 2;
+}
+
+.works-teaser-title {
+  font-size: clamp(65px, 12vw, 145px);
+  font-weight: 800;
+  line-height: .76;
+  letter-spacing: -.09em;
+  z-index: 2;
+}
+
+.works-teaser-title i {
+  color: #d6ff3f;
+  font-style: normal;
+}
+
+.works-teaser-circle {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border: 1px solid #d6ff3f55;
+  border-radius: 50%;
+  right: -100px;
+  top: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .works-teaser {
+    min-height: 290px;
+    padding: 20px;
+  }
+  .works-teaser-title {
+    font-size: 19vw;
+  }
+}
